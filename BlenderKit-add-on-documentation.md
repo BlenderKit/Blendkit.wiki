@@ -4,6 +4,7 @@
 
 ## Activation (Blender 3.0 and higher)
 Install BlenderKit to the newest version of Blender.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 * Open Blender. Go to preferences and, then open Add-ons.
 * Click on Install and find blenderkit-3.3.2.221220.zip in your Downloads folder.
