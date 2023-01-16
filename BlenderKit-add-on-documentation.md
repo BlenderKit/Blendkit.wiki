@@ -189,6 +189,9 @@ Show/hide the Assetbar viewport overlay.
 
 #### Models Search Options
 
+***
+
+
 ``Reference
 Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ Models``
 
@@ -266,6 +269,9 @@ Resolution of the asset (512x512 - ORIGINAL FILE).
 
 #### Materials Search Options
 
+***
+
+
 ``Reference
 Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ Materials``
 
@@ -315,6 +321,9 @@ Resolution of the asset (512x512 - ORIGINAL FILE).
 
 #### Scenes search options
 
+***
+
+
 ``Reference Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ Scenes``
 
 <img width="300" alt="searchscenes" src="https://user-images.githubusercontent.com/38409575/212678823-ed209b57-74ed-4b04-90c1-f25f72b484ee.png">
@@ -343,6 +352,9 @@ Choose if the scene will be linked or appended.
 
 #### HDRs search options
 
+***
+
+
 ``Reference Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ HDRs``
 
 <img width="332" alt="searchhdrs" src="https://user-images.githubusercontent.com/38409575/212679182-9731b75d-4c42-4fc9-be96-2a31338e8325.png">
@@ -370,6 +382,9 @@ Unpack assets after download.
 Resolution of the asset (512x512 - ORIGINAL FILE).
 
 #### Brushes search options
+
+***
+
 
 ``Reference Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ Brushes``
 
@@ -458,6 +473,9 @@ By default this is off so you can continue your work without any lag.
 
 #### Models Only Options
 
+***
+
+
 <img width="300" alt="Upload model" src="https://user-images.githubusercontent.com/38409575/212063232-ea4443e2-3079-447d-9ce4-f84553944fc5.png">
 
 ###### Style
@@ -521,6 +539,9 @@ Mark adult content.
 
 #### Materials Only Options
 
+***
+
+
 <img width="316" alt="uploadmaterial" src="https://user-images.githubusercontent.com/38409575/212063863-4af5555e-2920-4735-a4dc-677f73101ce6.png">
 
 ###### Style:
@@ -571,6 +592,9 @@ Mark adult content.
 
 ####  HDRs Only Options
 
+***
+
+
 <img width="308" alt="uploadhdrs" src="https://user-images.githubusercontent.com/38409575/212064680-988b730b-d4e0-4d6d-95fc-00f9fd67125c.png">
 
 ###### Read hdr upload instructions
@@ -584,6 +608,42 @@ Main category to put into.
 
 ###### Subcategory:
 Subcategory to put into.
+
+####  Brushes Only Options
+
+***
+
+<img width="300" alt="uploadbrushes" src="https://user-images.githubusercontent.com/38409575/212682970-88d3f3c9-006d-44fe-b44d-2d5a7e12d3ad.png">
+
+
+
+###### Read brush upload instructions
+Open a website in the browser. 
+
+###### Upload Brush
+Upload or re-upload asset+thumbnail+metadata.
+
+###### Category:
+Main category to put into.
+
+###### Private/Public
+Public assets go into the validation process. Validated assets are visible to all the users. Private assets are limited by your plan.
+
+###### License:
+Choose the license of the asset (Royalty Free, Creative Common Zero).
+
+###### Free/full
+Assets can be in free or full plan. Also free assets generate credits.
+
+###### Name
+Name of your asset.
+
+###### Descripton
+Description of your asset.
+
+###### Tags
+List of tags, separated by commas.
+
 
 ### Selected Model
 
