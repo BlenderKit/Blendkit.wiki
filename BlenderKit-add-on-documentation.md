@@ -13,7 +13,7 @@ Install BlenderKit to the newest version of Blender.
 
 ### Account and Login
 
-***
+**
 
 Click on the sign-up button to create a new account and activate it by pressing Log in directly in BlenderKit settings. It will direct you to log in through our website.
 
