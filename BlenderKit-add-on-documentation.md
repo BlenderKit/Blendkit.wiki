@@ -345,6 +345,8 @@ Choose if the scene will be linked or appended.
 <img width="332" alt="searchhdrs" src="https://user-images.githubusercontent.com/38409575/212679182-9731b75d-4c42-4fc9-be96-2a31338e8325.png">
 
 
+##### Search filters:
+
 ###### My Assets Only
 Search only for your 3D materials.
 
@@ -358,21 +360,18 @@ Category panel enables direct browsing of BlenderKit categories.
 
 <img width="334" alt="importsethdrs" src="https://user-images.githubusercontent.com/38409575/212679250-f794b7b9-2858-4f84-a526-291ec40ef527.png">
 
-
-###### Switch to scene after download
-Switch to scene after download.
-
-###### Link
-Choose if the scene will be linked or appended.
-
-###### Append
-Choose if the scene will be linked or appended.
-
 ###### Unpack files
 Unpack assets after download.
 
 ###### Max resolution
 Resolution of the asset (512x512 - ORIGINAL FILE).
+
+#### Brushes search options
+
+``Reference Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ Brushes``
+
+<img width="300" alt="searchbrushes" src="https://user-images.githubusercontent.com/38409575/212680238-3195cdbe-3bf6-4517-bc90-b6f318ea4ecf.png">
+
 
 #### Upload
 
