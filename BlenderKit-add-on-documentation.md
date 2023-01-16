@@ -44,6 +44,8 @@ The Assetbar shows search results and allows you to interact with them. It pops 
 * Drag and dropping an object or material directly into the scene.
 * Click on an item to link/append it to the scene.
 * Open the context menu of an item for further interaction (right click):
+
+
   - Search similar: Shows similar assets. <h>
   - See online: Opens the BlenderKit web page with this asset. <h> 
   - Author profile: Opens the link that the author has specified in a web browser. <h> 
