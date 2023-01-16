@@ -58,7 +58,9 @@ The Assetbar shows search results and allows you to interact with them. It pops 
   - Post comment: Allows you to comment on this asset.
   - Replace Active Models: Replace all selected assets with the last selected asset (active). If you use this option from the context menu, the target asset is downloaded and replaces selected assets.
 
+
 <img width="500" alt="rightclickmenu" src="https://user-images.githubusercontent.com/38409575/211808759-a6b27788-ebf4-48c0-ae53-c91c9a4f9467.png">
+
 
 * Use the Wheel to scroll the results.
 * Click arrows on the side of the Assetbar for a jump to the next or previous page.
@@ -301,7 +303,10 @@ Unpack assets after download.
 Resolution of the asset (512x512 - ORIGINAL FILE).
 
 #### Scenes search options
-My Assets Only
+
+``Reference Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ Scenes``
+
+###### My Assets Only
 Search only for your 3D materials.
 
 ##### Categories 
@@ -320,6 +325,8 @@ Choose if the scene will be linked or appended.
 
 
 #### HDRs search options
+
+``Reference Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ HDRs``
 
 ###### My Assets Only
 Search only for your 3D materials.
@@ -376,12 +383,16 @@ Set the assets privacy. Assets marked as Public will be automatically submitted 
 BlenderKit offers two [licenses](https://www.blenderkit.com/docs/licenses) for the assets. Both licenses allow for commercial and non-commercial use.
 
 **Royalty free:** Royalty-free commercial license
+
+
 **Creative Commons Zero:** Creative Commons Zero
 
 ###### Plan
 
 **Free**
 Assets can be in Free or in Full plan. Also free assets generate credits. You consent you want to release this asset as free for everyone.
+
+
 **Full**
 Assets can be in Free or in Full plan. Also free assets generate credits. Your asset will be only available for subscribers.
 
@@ -423,7 +434,7 @@ Use denoising.
 ###### Use GPU for thumbnail rendering (for assets upload)
 By default this is off so you can continue your work without any lag. 
 
-##### Models Only Options
+#### Models Only Options
 
 <img width="300" alt="Upload model" src="https://user-images.githubusercontent.com/38409575/212063232-ea4443e2-3079-447d-9ce4-f84553944fc5.png">
 
@@ -431,13 +442,21 @@ By default this is off so you can continue your work without any lag.
 Define the visual style of the asset.
 
 **Realistic:** Photo-realistic model
+
 **Painterly:** Hand-painted with visible strokes. Mostly For games.
+
 **Lowpoly:** Do not mix up with poly count!
+
 **Anime:** Anime style
+
 **2D Vector:** 2D vector graphics
+
 **3D graphics:** 3D graphics
+
 **Other:** Other style
+
 **Any:** Any style
+
 
 ###### Production Level
 Production state of the asset. Also templates should be actually finished, just the nature of it can be a template, like a thumbnail scene, finished mesh topology as start for modeling or similar.
@@ -544,7 +563,7 @@ Main category to put into.
 ###### Subcategory:
 Subcategory to put into.
 
-### Selected Model/Name Panel
+### Selected Model
 
 ``Reference
 Panel: Sidebar ‣ BlenderKit ‣ Selected model``
@@ -616,7 +635,7 @@ Global storage for your asset files, will use subdirectories for the contents.
 Where data will be stored for individual projects.
 
 ###### Use Directories:
-Which directories will be used for storing download data.( global and subdir, global, local)
+Which directories will be used for storing download data ( global and subdir, global, local).
 
 **Global and Subdir**
 Store files both in global lib and subdirectory of current project. Warning - each file can be many times on your harddrive, but helps you keep your project in one piece.
