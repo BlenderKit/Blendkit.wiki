@@ -12,6 +12,9 @@ Install BlenderKit to the newest version of Blender.
 <img width="500" alt="find and upload" src="https://user-images.githubusercontent.com/38409575/211802809-ea782b4e-b4a3-42c1-b70d-0ca4e0ddfa7a.gif">
 
 ### Account and Login
+
+***
+
 Click on the sign-up button to create a new account and activate it by pressing Log in directly in BlenderKit settings. It will direct you to log in through our website.
 
 ## Basic Usage
