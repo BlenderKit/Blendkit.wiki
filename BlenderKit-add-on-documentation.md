@@ -266,6 +266,10 @@ Resolution of the asset (512x512 - ORIGINAL FILE).
 ``Reference
 Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ Materials``
 
+<img width="300" alt="searchmaterials" src="https://user-images.githubusercontent.com/38409575/212678314-e4fed9ae-f0e8-4826-ae7a-8f5e96a61978.png">
+
+
+
 ##### Search filters:
 
 ###### My Assets Only
@@ -285,6 +289,10 @@ Only show assets with higher quality.
 Category panel enables direct browsing of BlenderKit categories.
 
 ##### Import Settings
+
+
+<img width="300" alt="importsetmaterials" src="https://user-images.githubusercontent.com/38409575/212678453-cc6de59a-c012-4fe6-a3e5-36facd62e701.png">
+
 
 ###### Auto-Map
 Reset object texture space and also add automatically a cube mapped uv to the object. This allows most materials to instantly apply to any mesh.  
@@ -306,6 +314,9 @@ Resolution of the asset (512x512 - ORIGINAL FILE).
 
 ``Reference Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ Scenes``
 
+<img width="300" alt="searchscenes" src="https://user-images.githubusercontent.com/38409575/212678823-ed209b57-74ed-4b04-90c1-f25f72b484ee.png">
+
+
 ###### My Assets Only
 Search only for your 3D materials.
 
@@ -313,6 +324,9 @@ Search only for your 3D materials.
 Category panel enables direct browsing of BlenderKit categories. 
 
 ##### Import Settings
+
+<img width="300" alt="importsetscenes" src="https://user-images.githubusercontent.com/38409575/212678870-aacf7127-b726-469f-aa0a-c04339c95581.png">
+
 
 ###### Switch to scene after download
 Switch to scene after download.
@@ -328,6 +342,9 @@ Choose if the scene will be linked or appended.
 
 ``Reference Panel: Sidebar ‣ BlenderKit ‣ Find and Upload ‣ Search ‣ HDRs``
 
+<img width="332" alt="searchhdrs" src="https://user-images.githubusercontent.com/38409575/212679182-9731b75d-4c42-4fc9-be96-2a31338e8325.png">
+
+
 ###### My Assets Only
 Search only for your 3D materials.
 
@@ -338,6 +355,9 @@ Search only for HDRs, this means images that have a range higher than 0-1 in the
 Category panel enables direct browsing of BlenderKit categories. 
 
 ##### Import Settings
+
+<img width="334" alt="importsethdrs" src="https://user-images.githubusercontent.com/38409575/212679250-f794b7b9-2858-4f84-a526-291ec40ef527.png">
+
 
 ###### Switch to scene after download
 Switch to scene after download.
