@@ -560,6 +560,10 @@ The material is animated.
 If the material uses textures, this value sets the length of one side of the texture. This value is very important so that the materials apply with the correct scale.
 
 #### Scenes Only Options
+
+***
+
+
 <img width="300" alt="uploadscene" src="https://user-images.githubusercontent.com/38409575/212064242-1ad7f4ce-708b-4c6e-a135-d70cffed8819.png">
 
 ###### Read scene upload instructions
