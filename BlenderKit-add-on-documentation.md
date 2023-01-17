@@ -6,7 +6,7 @@
 Install BlenderKit to the newest version of Blender.
 
 * Open Blender. Go to preferences and, then open Add-ons.
-* Click on Install and find blenderkit-3.3.2.221220.zip in your Downloads folder.
+* Click on Install and find blenderkit-(number of version).zip in your Downloads folder.
 * BlenderKit will appear in the add-ons list. Click on checkbox to enable BlenderKit.
 
 <img width="500" alt="find and upload" src="https://user-images.githubusercontent.com/38409575/211802809-ea782b4e-b4a3-42c1-b70d-0ca4e0ddfa7a.gif">
