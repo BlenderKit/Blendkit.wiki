@@ -139,10 +139,10 @@ This panel shows your login information, plan and information about your public 
 <img width="300" alt="BlenderKit profile" src="https://user-images.githubusercontent.com/38409575/212050808-83788634-caf4-47a5-8506-3e52747faaa1.png">
 
 ##### Change plan
-Open a website in the web browser (appears only when a user has a free plan).
+Open a [website with plans](https://www.blenderkit.com/plans/pricing/) in the web browser (appears only when a user has a free plan).
 
 ##### See My Uploads
-Open the BlenderKit website and show a list of your assets.
+Open the BlenderKit [website](https://www.blenderkit.com/my-assets) and show a list of your assets.
 
 #### BlenderKit Login Panel
 
@@ -223,7 +223,8 @@ Limit search file size. This uses the basic file size of the original file.
 
 ###### Condition
 Condition of the object (Unspecified, New, Used, Old, Desolate).
-Animated
+
+###### Animated
 Search only animated assets.
 
 ###### Quality limit (1 to 10)
@@ -512,7 +513,8 @@ Condition of the object.
 (Unspecified, New, Used, Old, Desolate.)
 
 ###### PBR Compatible
-The asset meets the [PBR standard](https://www.blenderkit.com/docs/pure-pbr-assetes).
+Tick if the asset meets the [PBR standard](https://www.blenderkit.com/docs/pure-pbr-assetes/). 
+Read what [PBR](https://en.wikipedia.org/wiki/Physically_based_rendering) is.
 
 ###### Design Properties:
 
@@ -548,10 +550,10 @@ Mark adult content.
 Style of material. (Realistic, Non photo-realistic, other)
 
 ###### Pure PBR Compatible
-The asset meets the [PBR standard](https://www.blenderkit.com/docs/pure-pbr-assetes). This means only image textures are used with no procedural textures, no color correction, and only PBR shaders are used.
+The asset meets the [PBR standard](https://www.blenderkit.com/docs/pure-pbr-assetes). This means only image textures are used with no procedural textures, no color correction, and only PBR shaders are used. Read what [PBR](https://en.wikipedia.org/wiki/Physically_based_rendering) is.
 
 ###### Needs UV
-Requires a UV set.
+Requires a UV set. Read what [UV](https://en.wikipedia.org/wiki/UV_mapping) is.
 
 ###### Animated
 The material is animated.
@@ -567,7 +569,7 @@ If the material uses textures, this value sets the length of one side of the tex
 <img width="300" alt="uploadscene" src="https://user-images.githubusercontent.com/38409575/212064242-1ad7f4ce-708b-4c6e-a135-d70cffed8819.png">
 
 ###### Read scene upload instructions
-Open the website in the browser.
+Open the [website](https://www.blenderkit.com/docs/uploading-scene/) with uploading scene tutorial in the browser.
 
 ###### Upload scene
 Upload or re-upload asset+thumbnail+metadata.
@@ -585,8 +587,7 @@ Production state of the asset. Also templates should be actually finished, just 
 Time when the item was designed. It can also be used for living creatures and other objects, for example, for a dinosaur you can set it to something like 240 million years.
 
 ###### Condition
-Condition of the object.
-Unspecified, New, Used, Old, Desolate.
+Condition of the object (Unspecified, New, Used, Old, Desolate).
 
 ###### Work Hours
 How long it has taken you to finish the asset? This value isn’t used in the BlenderKit scoring mechanism, but serves as comparison for administrators on how the [rating system performs](https://www.blenderkit.com/docs/rating).
@@ -602,7 +603,7 @@ Mark adult content.
 <img width="308" alt="uploadhdrs" src="https://user-images.githubusercontent.com/38409575/212064680-988b730b-d4e0-4d6d-95fc-00f9fd67125c.png">
 
 ###### Read hdr upload instructions
-Open a website in the browser. 
+Open the [website](https://www.blenderkit.com/docs/uploading-hdr/) with uploading a hdr instructions in the browser.
 
 ###### Upload Hdr
 Upload or re-upload asset+thumbnail+metadata.
@@ -622,7 +623,7 @@ Subcategory to put into.
 
 
 ###### Read brush upload instructions
-Open a website in the browser. 
+Open the [website](https://www.blenderkit.com/docs/uploading-brush/) with uploading a brush instructions in the browser.
 
 ###### Upload Brush
 Upload or re-upload asset+thumbnail+metadata.
@@ -666,8 +667,8 @@ Rating of the asset, also directly in the assetbar - without need to download as
 ###### Work Hours
 Estimate how many hour you saved thanks to this asset. Rating helps BlenderKit distribute rewards to authors, and thus it is very important for us that you rate assets and do it in a fair manner.
 
-###### Open Author´s Website
-Opens the website  in a web browser.
+###### Open Author Website
+Open the Author Website in a web browser.
 
 ###### Show Assets by Author
 Run search and display the assetbar at the same time.
@@ -676,7 +677,7 @@ Run search and display the assetbar at the same time.
 Search for similar assets in the library.
 
 ###### See online
-Opens the website  in a web browser.
+Opens the website with the selected model in a web browser.
 
 ###### Replace Active Models
 Replace all selected with this one.
@@ -689,10 +690,10 @@ Replace all selected with this one.
 Enable/ Disable Add-on.
 
 ###### Documentation
-Opens the website  in a web browser.
+Open the website with a [documentation](https://github.com/BlenderKit/blenderkit/wiki/BlenderKit-add-on-documentation) in a web browser.
 
 ###### Report a bug
-Opens the website  in a web browser.
+Open a [website](https://github.com/BlenderKit/blenderkit/issues) in your web browser where you can report the bug.
 
 ###### Remove
 Delete the add-on from the file system.
