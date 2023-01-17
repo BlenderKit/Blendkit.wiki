@@ -712,7 +712,10 @@ Login or register online.
 Log out from BlenderKit.
 
 ###### Your API Key
-The BlenderKit API Key. Get it from your page  on the website.
+The BlenderKit API Key. Get it from [your page](https://www.blenderkit.com/profile/) on the website.
+
+<img width="300" alt="apikey" src="https://user-images.githubusercontent.com/38409575/212889961-d3851a4f-edf5-45e9-837e-3af0e6da22ac.png">
+
 
 ###### Global Files Directory
 Global storage for your asset files, will use subdirectories for the contents.
