@@ -144,6 +144,20 @@ Open a [website with plans](https://www.blenderkit.com/plans/pricing/) in the we
 ##### See My Uploads
 Open the BlenderKit [website](https://www.blenderkit.com/my-assets) and show a list of your assets.
 
+##### Update (only appears when the add-on is updated)
+
+<img width="300" alt="Update_panel" src="https://user-images.githubusercontent.com/38409575/219060794-7666233e-5aa7-4724-9d58-a807da49f76d.png">
+
+###### Ignore
+Ignore update to prevent future popups.
+###### Update
+Update to the latest version of the BlenderKit add-on.
+###### Open website
+Open the [website](https://www.blenderkit.com/get-blenderkit/) in the web browser.
+###### Install manually
+Proceed to manually install update.
+
+
 #### BlenderKit Login Panel
 
 ``Reference
