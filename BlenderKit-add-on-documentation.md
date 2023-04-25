@@ -15,6 +15,9 @@ Install BlenderKit to the newest version of Blender.
 
 Click on the sign-up button to create a new account and activate it by pressing Log in directly in BlenderKit settings. It will direct you to log in through our website.
 
+## BlenderKit add-on Preferences
+Check the documentation page [BlenderKit Preferences](https://github.com/BlenderKit/blenderkit/wiki/BlenderKit-Preferences) for detailed information about preferences and how to configure the BlenderKit add-on.
+
 ## Basic Usage
 Type a search term into the search field.
 
@@ -696,8 +699,5 @@ Opens the website with the selected model in a web browser.
 ###### Replace Active Models
 Replace all selected with this one.
 
-## Preferences
-
-Check the documentation page [BlenderKit Preferences](https://github.com/BlenderKit/blenderkit/wiki/BlenderKit-Preferences) for detailed information about preferences and how to configure the BlenderKit add-on.
 
 
