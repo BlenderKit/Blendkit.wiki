@@ -8,17 +8,26 @@ Preferences allow you to configure and fine tune the add-on behaviour to your ne
 ### Show Assetbar when Starting Blender
 When checked the assetbar will be automatically shown on startup of every Blender instance.
 
-###### Log in
-Login or register online.
+### Account section
+#### Login
+Click on the login button to login into the add-on - this will open domain `www.blenderkit.com` in your default browser.
+1. Login on web - if you are not already logged in on the web, please fill in your username and password and confirm.
+2. Authorize on web - Once you are logged-in, or if you were already logged-in, authorize that you want to use your logged account in the add-on.
+3. Success - After confirmation text `Login went splendidly` should be shown. Congratulations, you are successfully logged into the BlenderKit add-on! You can now close the browser tab and start using the BlenderKit add-on.
 
-###### Sign up
-Login or register online. 
+Successful login will fill in the `Your API Key` field bellow.
 
-###### Log Out
+#### Sign up
+Click to open a webpage where you can create a new account on BlenderKit.com and then authorize for the add-on.
+
+#### Log Out
 Log out from BlenderKit.
 
-###### Your API Key
-The BlenderKit API Key. Get it from [your page](https://www.blenderkit.com/profile/) on the website.
+#### Your API Key
+Crypted API Key for your account which is used to authorize all API calls (search, download, upload etc.) to the BlenderKit.com server.
+This field is automatically populated during the login process.
+
+You can also paste the API Key in here manually from [your profile page](https://www.blenderkit.com/profile/) on BlenderKit.com, please use this only when normal login process fails.
 
 <img width="300" alt="apikey" src="https://user-images.githubusercontent.com/38409575/212889961-d3851a4f-edf5-45e9-837e-3af0e6da22ac.png">
 
