@@ -1,4 +1,3 @@
-# Preferences
 Navigate to `Blender Preferences -> Add-ons -> 3D View: BlenderKit Online Asset Library` to open BlenderKit add-on preferences.
 Preferences allow you to configure and fine tune the add-on behaviour to your needs and on the machine you are using.
 
