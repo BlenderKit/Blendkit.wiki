@@ -41,24 +41,24 @@ Type a search term into the search field.
 
 <img width="600" alt="assetbar" src="https://user-images.githubusercontent.com/38409575/211803720-c75e4016-4f3d-44a9-b005-8852cf5543b0.png">
 
-The Assetbar shows search results and allows you to interact with them. It pops up when the search results are retrieved from the server. The Assetbar can be shown or hidden by clicking the toggle with the eye icon next to the search field.
+The Assetbar shows search results and allows you to interact with them.
+It pops up when the search results are retrieved from the server.
+The Assetbar can be shown or hidden by clicking the toggle with the eye icon next to the search field.
 
 #### Actions that can be performed in the Assetbar:
 * Drag and dropping an object or material directly into the scene.
 * Click on an item to link/append it to the scene.
 * Open the context menu of an item for further interaction (right click):
 
-
   - Search similar: Shows similar assets. <h>
-  - See online: Opens the BlenderKit web page with this asset. <h> 
-  - Author profile: Opens the link that the author has specified in a web browser. <h> 
+  - See online/See full description: Opens the BlenderKit web page with this asset. <h>
   - Finds assets by Author: Displays all assets uploaded by the author of the selected 3D model. <h> 
-  - Click/drag from here: Transmits the asset directly to the scene. <h>
-  - See full description: Shows the full description of the asset.
+  - Bookmark: add asset into list of bookmarked assets.
   - Rate quality: Allows you to rate the quality of the asset.
-  - Rate complexity: Allows you to rate complexity of the asset.
-  - Work hours: Allows you to evaluate how many hours this asset has saved you time. 
+  - Rate complexity: Allows you to evaluate how many hours this asset has saved you time. 
   - Post comment: Allows you to comment on this asset.
+  - Author profile: Opens the link that the author has specified in a web browser. <h> 
+  - Click/drag from here: Transmits the asset directly to the scene. <h>
   - Replace Active Models: Replace all selected assets with the last selected asset (active). If you use this option from the context menu, the target asset is downloaded and replaces selected assets.
 
 
@@ -91,6 +91,9 @@ Search for these keywords.
 
 #### BlenderKit asset bar refresh (Eye icon)
 Click to hide asset bar.
+
+#### My Bookmarks
+Filters search result to show only bookmarked assets.
 
 #### Categories
 Search assets in categories.
