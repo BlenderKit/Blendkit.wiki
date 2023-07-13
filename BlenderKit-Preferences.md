@@ -108,20 +108,20 @@ Changing the port will cancel all running downloads and searches.
 
 ### IP version
 Which address family should be used for connections to BlenderKit.com server.
-- Use both IPv4 and IPv6: Add-on will use both IPv4 and IPv6 families of addresses for connections.
-- Use only IPv4: Add-on will use only IPv4 family of addresses for connections. This might fix connection issues on some systems connected to only IPv4 networks.
+- **Use both IPv4 and IPv6**: Add-on will use both IPv4 and IPv6 families of addresses for connections.
+- **Use only IPv4**: Add-on will use only IPv4 family of addresses for connections. This might fix connection issues on some systems connected to only IPv4 networks.
 
 ### SSL Context
 Which SSL Context should be used by Daemon for secured communication with BlenderKit.com server.
-- DEFAULT blank context: Daemon will use blank context `ssl.SSLContext()`.
+- **DEFAULT blank context**: Daemon will use blank context `ssl.SSLContext()`.
 This is the default agnostic context which is independent of operating systems or versions of Python.
-- PRECONFIGURED by SSL module: Daemon will use `ssl.create_default_context()`.
+- **PRECONFIGURED by SSL module**: Daemon will use `ssl.create_default_context()`.
 This might detect additional CA certificates installed to the system and fix SSL errors when behind proxy or VPNs.
 
 ### Proxy
-- SYSTEM: Add-on will use system-wide proxy settings, custom proxy settings in add-on preferences will be ignored.
-- NONE: Add-on will ignore both system-wide proxy settings and custom proxy settings defined in add-on preferences. All add-on HTTP requests will not go through any proxy server. 
-- CUSTOM: Add-on will use custom proxy settings, system proxy settings will be ignored. Please set the address in the add-on preferences below in the field “Custom proxy address”. This is an experimental feature, might not work on some systems.
+- **SYSTEM**: Add-on will use system-wide proxy settings, custom proxy settings in add-on preferences will be ignored.
+- **NONE**: Add-on will ignore both system-wide proxy settings and custom proxy settings defined in add-on preferences. All add-on HTTP requests will not go through any proxy server. 
+- **CUSTOM**: Add-on will use custom proxy settings, system proxy settings will be ignored. Please set the address in the add-on preferences below in the field “Custom proxy address”. This is an experimental feature, might not work on some systems.
 
 
 
@@ -154,10 +154,10 @@ Restore add-on backup.
 
 ## Runtime Info
 Greyed out part which provides some useful information about the locations where the add-on currently uses:
-- Installed at: where add-on is installed
-- Global directory: current global directory used by the add-on
-- Daemon log: path of file to which daemon process logs its messages (useful for debugging)
-- Temp directory: temporary directory which add-on uses to save thumbnails and other smaller files
+- **Installed at**: where add-on is installed
+- **Global directory**: current global directory used by the add-on
+- **Daemon log**: path of file to which daemon process logs its messages (useful for debugging)
+- **Temp directory**: temporary directory which add-on uses to save thumbnails and other smaller files
 
 
 
