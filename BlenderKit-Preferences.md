@@ -1,15 +1,33 @@
 Navigate to `Blender Preferences -> Add-ons -> 3D View: BlenderKit Online Asset Library` to open BlenderKit add-on preferences.
-Preferences allow you to configure and fine tune the add-on behaviour to your needs and on the machine you are using.
+Those are split into 6 sections: [Preferences](#preferences), [File Paths](#file-paths), [GUI Settings](#gui-settings), [Networking Settings](#networking-settings), [Updater Settings](#updater-settings) and [Runtime Info](#runtime-info).
+In BlenderKit preferences you can:
+- fine tune the add-on behaviour,
+- sign up, login or logout your BlenderKit account,
+- update the add-on,
+- get redirection to add-on documentation and bug tracker, 
+- see information about add-on version and file paths used on your computer.
 
 <img width="600" alt="preferences" src="https://user-images.githubusercontent.com/38409575/212066536-830bc085-47e8-42a5-8c4c-791c6f7f8815.png">
 
+
 ## Preferences
+General preferences located at the top allows you to handle your account and tweak some other general behaviour.
 
 ### Show Assetbar when Starting Blender
 When checked the assetbar will be automatically shown on startup of every Blender instance.
 
-### Account section
-#### Login
+
+### Sign up
+Click to open a webpage where you can create a new account on BlenderKit.com and then login to the add-on.
+
+Even with free account, you get improvements for the add-on functionality.
+As logged free/full user you can:
+- use free private upload space to privately save your creations and download them later anywhere, anytime,
+- bookmark your favourite assets for which you can search later,
+- give feedback to creators of asssets, rate and comment assets,
+- upload your creations publicly, became a creator.
+
+### Login
 Click on the login button to login into the add-on - this will open domain `www.blenderkit.com` in your default browser.
 1. Login on web - if you are not already logged in on the web, please fill in your username and password and confirm.
 2. Authorize on web - Once you are logged-in, or if you were already logged-in, authorize that you want to use your logged account in the add-on.
@@ -17,38 +35,54 @@ Click on the login button to login into the add-on - this will open domain `www.
 
 Successful login will fill in the `Your API Key` field bellow.
 
-#### Sign up
-Click to open a webpage where you can create a new account on BlenderKit.com and then authorize for the add-on.
-
-#### Log Out
+### Log Out
 Click to log out from BlenderKit.
 This will delete `Your API Key`.
 
 #### Your API Key
 Crypted API Key for your account which is used to authorize all API calls (search, download, upload etc.) to the BlenderKit.com server.
 This field is automatically populated during the login process.
-
-You can also paste the API Key in here manually from [your profile page](https://www.blenderkit.com/profile/) on BlenderKit.com, please use this only when normal login process fails.
+You can also paste the API Key in here manually from [your profile page](https://www.blenderkit.com/profile/) on BlenderKit.com, please use this permanent API key only when normal login process fails.
 
 <img width="300" alt="apikey" src="https://user-images.githubusercontent.com/38409575/212889961-d3851a4f-edf5-45e9-837e-3af0e6da22ac.png">
 
-
-### Global Files Directory
-Global storage for your asset files, will use subdirectories for the contents.
-
-### Project Assets Subdirectory
-Where data will be stored for individual projects.
+## File Paths
+File Paths settings allows you to configure 
 
 ### Use Directories:
 Which directories will be used for storing download data ( global and subdir, global, local).
-- Global and Subdir: Store files both in global lib and subdirectory of current project. Warning - each file can be many times on your harddrive, but helps you keep your project in one piece.
-- Global: Store downloaded files only in a global directory. This can bring problems when moving your projects, since assets won't be in the subdirectory of current project.
-- Local: Store downloaded files only in a local directory. This can use more bandwidth when you reuse assets in different projects. 
+- Global directory and Project's subdirectory:
+Save downloaded asset files in both the global directory and the subdirectory of the current project.
+
+- Global directory:
+Store downloaded files only in a global directory.
+This can bring problems when moving your projects, since assets won't be in the subdirectory of current project.
+But it will save your hard disk space.
+
+- Project's Subdirectory:
+Store downloaded files only in a local directory.
+This can use more bandwidth when you reuse assets in different projects. 
+
+### Global Directory
+Global storage for your asset files, which will use subdirectories for the contents.
+This directory will be also used by the daemon to save its logs and other information in `daemon` subdirectory.
+
+### Project Assets Subdirectory
+Name of the subdirectory in the project, where add-on will store asset data used in individual project.
 
 ### Unpack files
-Unpack assets after download.
+Whether to unpack assets after download.
 - With unpack on, you can access your textures easier, and resolution swapping of assets is possible.
 - With unpack off, you can avoid some issues that are caused by other addons like e.g. Megascans. Switch unpack off if you encounter problems like stuck downloads.
+
+## GUI Settings
+
+## Networking Settings
+
+## Updater Settings
+
+## Runtime Info
+
 
 ### Assetbar Thumbnail Size
 Size of the asset thumbnails in the Assetbar.
