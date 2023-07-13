@@ -1,11 +1,11 @@
-Navigate to `Blender Preferences -> Add-ons -> 3D View: BlenderKit Online Asset Library` to open BlenderKit add-on preferences.
-Those are split into 6 sections: [Preferences](#preferences), [File Paths](#file-paths), [GUI Settings](#gui-settings), [Networking Settings](#networking-settings), [Updater Settings](#updater-settings) and [Runtime Info](#runtime-info).
-In BlenderKit preferences you can:
+Navigate to `Blender Preferences -> Add-ons -> 3D View: BlenderKit Online Asset Library` to open BlenderKit add-on preferences, in which you can:
 - fine tune the add-on behaviour,
 - sign up, login or logout your BlenderKit account,
 - update the add-on,
 - get redirection to add-on documentation and bug tracker, 
 - see information about add-on version and file paths used on your computer.
+
+The BlenderKit add-on preferences are split into 6 sections: [Preferences](#preferences), [File Paths](#file-paths), [GUI Settings](#gui-settings), [Networking Settings](#networking-settings), [Updater Settings](#updater-settings) and [Runtime Info](#runtime-info).
 
 <img width="600" alt="preferences" src="https://user-images.githubusercontent.com/38409575/212066536-830bc085-47e8-42a5-8c4c-791c6f7f8815.png">
 
@@ -39,27 +39,27 @@ Successful login will fill in the `Your API Key` field bellow.
 Click to log out from BlenderKit.
 This will delete `Your API Key`.
 
-#### Your API Key
+### Your API Key
 Crypted API Key for your account which is used to authorize all API calls (search, download, upload etc.) to the BlenderKit.com server.
 This field is automatically populated during the login process.
 You can also paste the API Key in here manually from [your profile page](https://www.blenderkit.com/profile/) on BlenderKit.com, please use this permanent API key only when normal login process fails.
 
 <img width="300" alt="apikey" src="https://user-images.githubusercontent.com/38409575/212889961-d3851a4f-edf5-45e9-837e-3af0e6da22ac.png">
 
-## File Paths
-File Paths settings allows you to configure 
 
+
+## File Paths
 ### Use Directories:
-Which directories will be used for storing download data ( global and subdir, global, local).
-- Global directory and Project's subdirectory:
+Which directories will be used for storing download data:
+- **Global directory and Project's subdirectory**:
 Save downloaded asset files in both the global directory and the subdirectory of the current project.
 
-- Global directory:
+- **Global directory**:
 Store downloaded files only in a global directory.
 This can bring problems when moving your projects, since assets won't be in the subdirectory of current project.
 But it will save your hard disk space.
 
-- Project's Subdirectory:
+- **Project's Subdirectory**:
 Store downloaded files only in a local directory.
 This can use more bandwidth when you reuse assets in different projects. 
 
@@ -77,59 +77,87 @@ Whether to unpack assets after download.
 
 ## GUI Settings
 
-## Networking Settings
-
-## Updater Settings
-
-## Runtime Info
-
-
 ### Assetbar Thumbnail Size
 Size of the asset thumbnails in the Assetbar.
 
 ### Max Assetbar Rows
 Max rows of assetbar in the 3D view.
 
-### Use GPU for Thumbnails Rendering (for assets uploads) 
-By default this is off so you can continue your work without any lag. 
+### Search Field Width
+On default value 0, the BlenderKit will automatically adjusts the width of the text search field based on the width of the Blender window.
+Set the value of Search Field Width to number higher than 0 to adjust and fix the width as you need.
 
-### Networking settings
-#### Deamon port
-Port to be used for startup and communication with download deamon. Changing the port will cancel all running downloads and searches.
+### Show Blenderkit search in 3D view header
+Unselect this option to hide the BlenderKit search in the 3D view.
+You can search in the right add-on column.
 
-#### IP version
+### Show tips when starting Blender
+BlenderKit will show you tips for the usage when you start new Blender instance.
+Deselect this option to stop tips from showing.
+
+### Receive online announcements when starting Blender
+BlenderKit checks for important announcements on the BlenderKit server and show them on the start in form similar to tips.
+(Tip will be skipped if announcement is present.)
+You can turn the online announcements off by deselecting this option.
+
+
+## Networking settings
+### Deamon port
+Port to be used for startup and communication with download deamon.
+Changing the port will cancel all running downloads and searches.
+
+### IP version
 Which address family should be used for connections to BlenderKit.com server.
 - Use both IPv4 and IPv6: Add-on will use both IPv4 and IPv6 families of addresses for connections.
 - Use only IPv4: Add-on will use only IPv4 family of addresses for connections. This might fix connection issues on some systems connected to only IPv4 networks.
 
-#### SSL Context
+### SSL Context
 Which SSL Context should be used by Daemon for secured communication with BlenderKit.com server.
 - DEFAULT blank context: Daemon will use blank context `ssl.SSLContext()`.
 This is the default agnostic context which is independent of operating systems or versions of Python.
 - PRECONFIGURED by SSL module: Daemon will use `ssl.create_default_context()`.
 This might detect additional CA certificates installed to the system and fix SSL errors when behind proxy or VPNs.
 
-#### Proxy
+### Proxy
 - SYSTEM: Add-on will use system-wide proxy settings, custom proxy settings in add-on preferences will be ignored.
 - NONE: Add-on will ignore both system-wide proxy settings and custom proxy settings defined in add-on preferences. All add-on HTTP requests will not go through any proxy server. 
 - CUSTOM: Add-on will use custom proxy settings, system proxy settings will be ignored. Please set the address in the add-on preferences below in the field “Custom proxy address”. This is an experimental feature, might not work on some systems.
 
-### Updater settings
-#### Auto-check for updates
-If enabled, auto-check for using an interval.
 
-#### Enable pre-releases
-If enabled, updater will also include pre-release versions.
 
-#### Interval between checks
+## Updater Settings
+
+### Auto-check for updates
+BlenderKit automatically checks if there is newer version of the add-on available.
+Deselect to turn automatic update checks off.
+
+### Interval between checks
+Value defining how often the BlenderKit should check for newer versions.
 Months - Number of months between checking for updates.
 Days - Number of days between checking for updates.
 
-#### Check now for blenderkit update
+### Enable pre-releases
+Enable this option if you want BlenderKit auto-updater to also check for pre-release versions.
+The pre-release versions (alpha, beta, release-candidate) can be unstable, however they contain latest features and bug fixes.
+Enable pre-release if you want to try the newest versions of BlenderKit and give feedback on its functionality.
+But be aware there can be problems - which we will fix soon after you write us.
+
+### Check now for blenderkit update
 Check now for and update to the blenderkit add-on.
 
-#### (Re)install add-on version
+### (Re)install add-on version
 Install a targeted version of the blenderkit add-on.
 
-#### Restore add-on backup
+### Restore add-on backup
 Restore add-on backup.
+
+
+## Runtime Info
+Greyed out part which provides some useful information about the locations where the add-on currently uses:
+- Installed at: where add-on is installed
+- Global directory: current global directory used by the add-on
+- Daemon log: path of file to which daemon process logs its messages (useful for debugging)
+- Temp directory: temporary directory which add-on uses to save thumbnails and other smaller files
+
+
+
