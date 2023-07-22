@@ -117,16 +117,12 @@ Which SSL Context should be used by Daemon for secured communication with Blende
 This is the default agnostic context which is independent of operating systems or versions of Python.
 - **PRECONFIGURED by SSL module**: Daemon will use `ssl.create_default_context()`.
 This might detect additional CA certificates installed to the system and fix SSL errors when behind proxy or VPNs.
-- **DISABLED** - Daemon will not use SSL context to check SSL certificates.
-Try this if you face SSL errors, but be aware that this is unsecure and should be used only for debugging purposes.
-Setting CA certificates path if your company network, proxy server or VPN adds custom certificates to chain is preferred and secure.
+- **DISABLED** - This setting will cause the daemon to bypass the SSL context, hence not verifying SSL certificates. You may resort to this if you're encountering SSL errors, but please note that this is a less secure approach and should only be applied in debugging situations. If your corporate network, proxy server, or VPN introduces custom certificates to the chain, the preferred and safer approach would be to properly configure the path for your CA certificates. To configure the path, choose `CUSTOM` in proxy option. This will enable `Custom CA certificates path` option in preferences, in which you can specify path to trusted certificates for your company network, proxy or VPN.
 
 ### Proxy
 - **SYSTEM**: Add-on will use system-wide proxy settings, custom proxy settings in add-on preferences will be ignored.
 - **NONE**: Add-on will ignore both system-wide proxy settings and custom proxy settings defined in add-on preferences. All add-on HTTP requests will not go through any proxy server. 
 - **CUSTOM**: Add-on will use custom proxy settings, system proxy settings will be ignored. Please set the address in the add-on preferences below in the field “Custom proxy address”. This is an experimental feature, might not work on some systems.
-
-
 
 ## Updater Settings
 
