@@ -33,7 +33,9 @@ Type a search term into the search field.
 
 <img width="300" alt="dragdrop" src="https://user-images.githubusercontent.com/38409575/211803920-abab48d6-0511-42ab-b599-c815cdecdcf9.png">
 
-### Details
+### Asset download behaviour
+
+Downloads behave differently based on their asset type:
 
 - models are downloaded and placed into the scene, if you use the drag, they are placed in the exact location,
 - materials are downloaded, if you use the drag, they are applied to the model you have dragged them over,
@@ -41,7 +43,8 @@ Type a search term into the search field.
 - HDRs are downloaded and applied to current scene,
 - brushes are downloaded and added into available brushes.
 
-TIP: you can cancel the drag-and-drop action by pressing ESC button to prevent the asset (model, material) from being downloaded and placed into the scene.
+### Cancel drag-and-drop
+You can cancel the drag-and-drop action by pressing ESC button to prevent the asset (model, material) from being downloaded and placed into the scene.
 
 ## Interface
 
