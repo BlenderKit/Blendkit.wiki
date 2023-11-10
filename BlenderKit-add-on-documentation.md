@@ -29,9 +29,19 @@ Type a search term into the search field.
 
 <img width="600" alt="assetbar" src="https://user-images.githubusercontent.com/38409575/211803720-c75e4016-4f3d-44a9-b005-8852cf5543b0.png">
 
-3. The results are shown in the Assetbar.
+3. Click on the asset to download it or drag the model or material directly into the scene.
 
 <img width="300" alt="dragdrop" src="https://user-images.githubusercontent.com/38409575/211803920-abab48d6-0511-42ab-b599-c815cdecdcf9.png">
+
+### Details
+
+- models are downloaded and placed into the scene, if you use the drag, they are placed in the exact location,
+- materials are downloaded, if you use the drag, they are applied to the model you have dragged them over,
+- scenes are downloaded and added to the project as new scene,
+- HDRs are downloaded and applied to current scene,
+- brushes are downloaded and added into available brushes.
+
+TIP: you can cancel the drag-and-drop action by pressing ESC button to prevent the asset (model, material) from being downloaded and placed into the scene.
 
 ## Interface
 
