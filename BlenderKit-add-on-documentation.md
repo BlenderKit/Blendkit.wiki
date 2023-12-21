@@ -43,8 +43,14 @@ Downloads behave differently based on their asset type:
 - HDRs are downloaded and applied to current scene,
 - brushes are downloaded and added into available brushes.
 
-### Cancel drag-and-drop
+### Drag-and-Drop
+
+#### Rotate asset
+During drag-and-drop, you can rotate the dragged asset's outline box by 90 degrees using the mouse wheel.
+
+#### Cancel drag-and-drop
 You can cancel the drag-and-drop action by pressing ESC button to prevent the asset (model, material) from being downloaded and placed into the scene.
+
 
 ## Interface
 
