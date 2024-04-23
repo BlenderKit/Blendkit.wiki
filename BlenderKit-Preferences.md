@@ -13,10 +13,6 @@ The BlenderKit add-on preferences are split into 6 sections: [Preferences](#pref
 ## Preferences
 General preferences located at the top allows you to handle your account and tweak some other general behaviour.
 
-### Show Assetbar when Starting Blender
-When checked the assetbar will be automatically shown on startup of every Blender instance.
-
-
 ### Sign up
 Click to open a webpage where you can create a new account on BlenderKit.com and then login to the add-on.
 
@@ -65,10 +61,10 @@ This can use more bandwidth when you reuse assets in different projects.
 
 ### Global Directory
 Global storage for your asset files, which will use subdirectories for the contents.
-This directory will be also used by the daemon to save its logs and other information in `daemon` subdirectory.
+This directory will be also used by the Client to save its logs and other information in `client` subdirectory. By default this directory is named `blenderkit_data` and is located in your HOME directory (C:\Users\username on Windows, \Users\username\ on Mac, ~ on Linux).
 
 ### Project Assets Subdirectory
-Name of the subdirectory in the project, where add-on will store asset data used in individual project.
+Name of the subdirectory in the currently open project, where add-on will store asset data used in individual project.
 
 ### Unpack files
 Whether to unpack assets after download.
@@ -77,11 +73,14 @@ Whether to unpack assets after download.
 
 ## GUI Settings
 
+### Show Assetbar when Starting Blender
+When checked the assetbar will be automatically shown on startup of every Blender instance.
+
 ### Assetbar Thumbnail Size
-Size of the asset thumbnails in the Assetbar.
+Size of the asset thumbnails in the Assetbar. Lower this number to make the thumbnails smaller.
 
 ### Max Assetbar Rows
-Max rows of assetbar in the 3D view.
+Max rows of assetbar in the 3D view. Increase this number to see more assets without need for scrolling.
 
 ### Search Field Width
 On default value 0, the BlenderKit will automatically adjusts the width of the text search field based on the width of the Blender window.
@@ -90,6 +89,9 @@ Set the value of Search Field Width to number higher than 0 to adjust and fix th
 ### Show Blenderkit search in 3D view header
 Unselect this option to hide the BlenderKit search in the 3D view.
 You can search in the right add-on column.
+
+### Show BlenderKit in Object Context Menu
+BlenderKit shortcut menu is displayed by default in the Object Context Menu (right click on the object). If you do not want the BlenderKit menu in there, uncheck this option.
 
 ### Show tips when starting Blender
 BlenderKit will show you tips for the usage when you start new Blender instance.
@@ -102,27 +104,25 @@ You can turn the online announcements off by deselecting this option.
 
 
 ## Networking settings
-### Deamon port
-Port to be used for startup and communication with download deamon.
-Changing the port will cancel all running downloads and searches.
+### Client port
+Port to be used for startup and communication with BlenderKit-Client.
+Changing the port will cancel all running downloads and searches and will force the Client to restart.
 
 ### IP version
 Which address family should be used for connections to BlenderKit.com server.
 - **Use both IPv4 and IPv6**: Add-on will use both IPv4 and IPv6 families of addresses for connections.
 - **Use only IPv4**: Add-on will use only IPv4 family of addresses for connections. This might fix connection issues on some systems connected to only IPv4 networks.
 
-### SSL Context
-Which SSL Context should be used by Daemon for secured communication with BlenderKit.com server.
-- **DEFAULT blank context**: Daemon will use blank context `ssl.SSLContext()`.
-This is the default agnostic context which is independent of operating systems or versions of Python.
-- **PRECONFIGURED by SSL module**: Daemon will use `ssl.create_default_context()`.
-This might detect additional CA certificates installed to the system and fix SSL errors when behind proxy or VPNs.
-- **DISABLED** - This setting will cause the daemon to bypass the SSL context, hence not verifying SSL certificates. You may resort to this if you're encountering SSL errors, but please note that this is a less secure approach and should only be applied in debugging situations. If your corporate network, proxy server, or VPN introduces custom certificates to the chain, the preferred and safer approach would be to properly configure the path for your CA certificates. To configure the path, choose `CUSTOM` in proxy option. This will enable `Custom CA certificates path` option in preferences, in which you can specify path to trusted certificates for your company network, proxy or VPN.
+### SSL Verification
+WHether BlenderKit-Client should check for validity of certificates durring secured HTTPS communication with BlenderKit.com server.
+- **Enabled SSL Verification**: Client will use default SSL settings and will check the validity of server's certificates to secure the communication with the server is encrypted, private and not manipulated by anyone between your computer and server.
+- **Disabled SSL Verification** - This setting will cause the Client to not verify the TLS/SSL certificates. You may resort to this if you're encountering TLS/SSL errors, but please note that this is a less secure approach and should only be applied in debugging situations. If your corporate network, proxy server, or VPN introduces custom certificates to the chain, the preferred and safer approach would be to properly configure the path for your CA certificates.
 
 ### Proxy
-- **SYSTEM**: Add-on will use system-wide proxy settings, custom proxy settings in add-on preferences will be ignored.
-- **NONE**: Add-on will ignore both system-wide proxy settings and custom proxy settings defined in add-on preferences. All add-on HTTP requests will not go through any proxy server. 
-- **CUSTOM**: Add-on will use custom proxy settings, system proxy settings will be ignored. Please set the address in the add-on preferences below in the field “Custom proxy address”. This is an experimental feature, might not work on some systems.
+- **SYSTEM**: Add-on will detect proxy configuration in system settings, if nothing is found it will try to detect it from HTTPS_PROXY environment variable. Custom proxy settings in add-on preferences will be ignored.
+- **ENVIRONMENT**:  Add-on will detect proxy configuration only from environement variable HTTPS_PROXY.
+- **NONE**: Add-on will ignore system proxy settings, HTTPS_PROXY env var, and custom proxy settings defined in add-on preferences. All add-on HTTP requests will not go through any proxy server. 
+- **CUSTOM**: Add-on will use custom proxy settings, system proxy settings will be ignored. Please set the address in the add-on preferences below in the field “Custom proxy address”.
 
 ## Updater Settings
 
@@ -155,7 +155,7 @@ Restore add-on backup.
 Greyed out part which provides some useful information about the locations where the add-on currently uses:
 - **Installed at**: where add-on is installed
 - **Global directory**: current global directory used by the add-on
-- **Daemon log**: path of file to which daemon process logs its messages (useful for debugging)
+- **BlenderKit-client log**: path of file to which Client process logs its messages (useful for debugging)
 - **Temp directory**: temporary directory which add-on uses to save thumbnails and other smaller files
 
 
