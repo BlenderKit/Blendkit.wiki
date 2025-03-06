@@ -53,41 +53,67 @@ You can cancel the drag-and-drop action by pressing ESC button to prevent the as
 
 
 ## Interface
-
-### Assetbar
+## Assetbar
 
 `Reference Panel: Assetbar`
 
 <img width="600" alt="assetbar" src="https://user-images.githubusercontent.com/38409575/211803720-c75e4016-4f3d-44a9-b005-8852cf5543b0.png">
 
-The Assetbar shows search results and allows you to interact with them.
-It pops up when the search results are retrieved from the server.
-The Assetbar can be shown or hidden by clicking the toggle with the eye icon next to the search field.
+The Assetbar shows search results and allows you to interact with them. It pops up when the search results are retrieved from the server. The Assetbar can be shown or hidden by clicking the toggle with the eye icon next to the search field or by pressing the semicolon (`;`) key.
+
+### Tab Navigation
+
+The Assetbar supports multiple tabs to help you organize different searches. Each tab maintains its own search history and results.
+
+#### Tab Navigation Shortcuts:
+
+* **Ctrl+T**: Create a new tab
+* **Ctrl+W**: Close the current tab (cannot close the last remaining tab)
+* **Ctrl+Tab**: Switch to the next tab
+* **Ctrl+Shift+Tab**: Switch to the previous tab
+* **Ctrl+1** through **Ctrl+9**: Jump directly to tabs 1-9
+
+#### History Navigation:
+
+* **Alt+Left Arrow**: Navigate back in search history
+* **Alt+Right Arrow**: Navigate forward in search history
+
+### Asset Interaction
 
 #### Actions that can be performed in the Assetbar:
+
 * Drag and dropping an object or material directly into the scene.
 * Click on an item to link/append it to the scene.
-* Open the context menu of an item for further interaction (right click):
-
-  - Search similar: Shows similar assets. <h>
-  - See online/See full description: Opens the BlenderKit web page with this asset. <h>
-  - Finds assets by Author: Displays all assets uploaded by the author of the selected 3D model. <h> 
-  - Bookmark: add asset into list of bookmarked assets.
-  - Rate quality: Allows you to rate the quality of the asset.
-  - Rate complexity: Allows you to evaluate how many hours this asset has saved you time. 
-  - Post comment: Allows you to comment on this asset.
-  - Author profile: Opens the link that the author has specified in a web browser. <h> 
-  - Click/drag from here: Transmits the asset directly to the scene. <h>
-  - Replace Active Models: Replace all selected assets with the last selected asset (active). If you use this option from the context menu, the target asset is downloaded and replaces selected assets.
-
+* Open the context menu of an item for further interaction (right click):  
+   * Search similar: Shows similar assets.  
+   * See online/See full description: Opens the BlenderKit web page with this asset.  
+   * Finds assets by Author: Displays all assets uploaded by the author of the selected 3D model.  
+   * Bookmark: add asset into list of bookmarked assets.  
+   * Rate quality: Allows you to rate the quality of the asset.  
+   * Rate complexity: Allows you to evaluate how many hours this asset has saved you time.  
+   * Post comment: Allows you to comment on this asset.  
+   * Author profile: Opens the link that the author has specified in a web browser.  
+   * Click/drag from here: Transmits the asset directly to the scene.  
+   * Replace Active Models: Replace all selected assets with the last selected asset (active). If you use this option from the context menu, the target asset is downloaded and replaces selected assets.
 
 <img width="500" alt="rightclickmenu" src="https://user-images.githubusercontent.com/38409575/211808759-a6b27788-ebf4-48c0-ae53-c91c9a4f9467.png">
 
+### Keyboard Shortcuts in the Assetbar:
+
+* **Mouse Wheel**: Scroll through results
+* **A**: Search for other assets by the same author
+* **B**: Bookmark the asset
+* **C**: Search for assets in the same category
+* **P**: Open the author's BlenderKit profile
+* **R**: Open the rating menu for the asset
+* **S**: Search for similar assets
+* **W**: Open the author's personal webpage
+* **X**: Delete the asset from your hard drive
 
 * Use the Wheel to scroll the results.
 * Click arrows on the side of the Assetbar for a jump to the next or previous page.
-* Left-click and move the asset panel to the desired location. 
-* Unlock the asset (when the user has a free plan). 
+* Left-click and move the asset panel to the desired location.
+* Unlock the asset (when the user has a free plan).
 
 <img width="287" alt="unlockasset" src="https://user-images.githubusercontent.com/38409575/211808966-d09432e4-75a8-4b25-aa2c-2052ae23f280.png">
 
